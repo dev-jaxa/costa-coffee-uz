@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 250" width="100%" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A0E17" />
+      <stop offset="50%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#1A0B12" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#818CF8" />
+      <stop offset="100%" stop-color="#34D399" />
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.55" />
+    </linearGradient>
+  </defs>
+
+  <rect x="2" y="2" width="856" height="246" rx="16" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="1.5" />
+
+  <!-- Terminal Window Header -->
+  <rect x="2" y="2" width="856" height="36" rx="16" fill="#161B22" />
+  <rect x="2" y="24" width="856" height="14" fill="#161B22" />
+  <line x1="2" y1="38" x2="858" y2="38" stroke="#1E293B" stroke-width="1" />
+
+  <!-- macOS Traffic Lights -->
+  <circle cx="24" cy="20" r="5.5" fill="#FF5F56" />
+  <circle cx="42" cy="20" r="5.5" fill="#FFBD2E" />
+  <circle cx="60" cy="20" r="5.5" fill="#27C93F" />
+
+  <text x="430" y="24" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">
+    dev-jaxa@uzbekistan:~/projects/costa-coffee-uz
+  </text>
+
+  <!-- Terminal Content -->
+  <text x="36" y="76" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">
+    ❯ <tspan fill="#CBD5E1">npx next build &amp;&amp; vercel --prod</tspan>
+  </text>
+
+  <text x="36" y="128" fill="url(#accentGrad)" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="38" font-weight="800" letter-spacing="-0.5">
+    costa-coffee-uz
+  </text>
+
+  <text x="36" y="160" fill="#E2E8F0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="500">
+    Costa Coffee Uzbekistan — Winter-Themed Coffee Ordering Web App
+  </text>
+
+  <!-- Pills -->
+  <rect x="36" y="184" width="112" height="28" rx="14" fill="#6B1831" />
+  <text x="92" y="202" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">
+    Next.js 16
+  </text>
+
+  <rect x="158" y="184" width="116" height="28" rx="14" fill="#1E293B" stroke="#38BDF8" stroke-opacity="0.4" />
+  <text x="216" y="202" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">
+    Turso libSQL
+  </text>
+
+  <rect x="284" y="184" width="100" height="28" rx="14" fill="#1E293B" stroke="#34D399" stroke-opacity="0.4" />
+  <text x="334" y="202" text-anchor="middle" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">
+    ● LIVE
+  </text>
+</svg>

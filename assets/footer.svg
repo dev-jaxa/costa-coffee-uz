@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 64" width="100%" fill="none">
+  <defs>
+    <linearGradient id="footBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.35" />
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.35" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="856" height="60" rx="12" fill="#0D1117" stroke="url(#footBorder)" stroke-width="1" />
+  <text x="430" y="37" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">
+    ❯ built by <tspan fill="#38BDF8">@dev-jaxa</tspan> · deployed on <tspan fill="#34D399">Vercel</tspan> · powered by <tspan fill="#818CF8">Turso</tspan>
+  </text>
+</svg>
