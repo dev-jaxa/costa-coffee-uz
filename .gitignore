@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local sqlite & stitch raw exports
+local.db*
+stitch_costa_coffee_uzbekistan_web.zip
+stitch_costa_coffee_uzbekistan_web/
+screens/
